@@ -1,0 +1,8 @@
+{
+    "title": "DeployTest",
+    "identifier": "com.yourcompany.wizardEVAP.DeployTest",
+    "orientation": "auto",
+    "versioncode": 1,
+    "versionname": "1.0.0",
+    "stage": "test"
+}

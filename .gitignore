@@ -1,0 +1,26 @@
+# Qt Creator files
+*.user
+*.pro.user
+*.qmake.stash
+*.qmake.cache
+
+# Build folders
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.app
+*.log
+
+# IDE configs
+.vscode/
+.idea/
